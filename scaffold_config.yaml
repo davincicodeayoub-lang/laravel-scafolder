@@ -1,0 +1,32 @@
+# Laravel CRUD Scaffold Generator Configuration
+
+# Default options
+generate_tests: true
+generate_views: true
+generate_policy: false
+
+# Output directory for generated files (can be folder name or absolute path)
+project_root: mylaravel
+
+# View options
+pagination_size: 15
+use_bootstrap: true
+
+# Factory defaults
+default_factory_count: 10
+
+# Field type aliases (for convenience)
+field_aliases:
+  str: string
+  int: integer
+  bool: boolean
+  txt: text
+
+# Default modifiers for specific field names
+auto_modifiers:
+  email:
+    - unique
+  password:
+    - nullable: false
+  slug:
+    - unique

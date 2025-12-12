@@ -1,0 +1,2 @@
+# Project Python dependencies
+pyyaml>=6.0
